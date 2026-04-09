@@ -1,4 +1,4 @@
-#Teste prático
+# Teste prático
 
 Considerando que uma indústria possui as pessoas/funcionários abaixo:
 
@@ -11,29 +11,40 @@ Diante disso, você deve desenvolver um projeto java, com os seguintes requisito
     Feito
 
 3 – Deve conter uma classe Principal para executar as seguintes ações:
+
 3.1 – Inserir todos os funcionários, na mesma ordem e informações da tabela acima.
     Feito
+
 3.2 – Remover o funcionário “João” da lista.
     Feito
+
 3.3 – Imprimir todos os funcionários com todas suas informações, sendo que:
     • informação de data deve ser exibido no formato dd/mm/aaaa;
     • informação de valor numérico deve ser exibida no formatado com separador de milhar como ponto e decimal como vírgula.
     Feito formatação com DecimalFormat
+
 3.4 – Os funcionários receberam 10% de aumento de salário, atualizar a lista de funcionários com novo valor.
     Feito
+
 3.5 – Agrupar os funcionários por função em um MAP, sendo a chave a “função” e o valor a “lista de funcionários”.
     Usuário mapeados e impressos os seus dados quando o mapeamento é feito.
 3.6 – Imprimir os funcionários, agrupados por função.
+
 3.8 – Imprimir os funcionários que fazem aniversário no mês 10 e 12.
     Feito
+
 3.9 – Imprimir o funcionário com a maior idade, exibir os atributos: nome e idade.
     Feito
+
 3.10 – Imprimir a lista de funcionários por ordem alfabética.
     Usando o .sort() ordenei toda a lista, entendo o efeito colateral de que agora a lista esta ordenada, caso nao fosse possivel outra solução seria abordada.
+
 3.11 – Imprimir o total dos salários dos funcionários.
     Valor impresso e formato de conforme requisitado anteriormente
+
 3.12 – Imprimir quantos salários mínimos ganha cada funcionário, considerando que o salário mínimo é R$1212.00.
     Feito
+    
  
 Orientações gerais:
     • você poderá utilizar a ferramenta que tem maior domínio (exemplos: eclipse, netbeans etc);
